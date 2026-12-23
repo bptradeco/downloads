@@ -19,5 +19,19 @@
     "file": "files/BPJournalCapture.zip",
     "sha256": "28ca57e1937c7e8981349977f2ac30822aad642b6b57d43237f8f65761176fa1",
     "guide": "https://bptrade.co/tools"
+  },
+  {
+    "tag": "session-range-boxes-1.0.1",
+    "title": "BP Session Range Boxes 1.0.1",
+    "file": "files/BPSessionRangeBoxes.zip",
+    "sha256": "b34f447b27df3c1bc02a4a6924bfdad1db29f4cb58a353323dc695f3f8ff729a",
+    "guide": "https://bptrade.co/guides/bp-session-range-boxes"
+  },
+  {
+    "tag": "journal-pack-2026-12-20",
+    "title": "BP Journal Pack: BP Snap 1.1.0 and BP Trade Review 1.0.2",
+    "file": "files/BPJournalPack.zip",
+    "sha256": "d6b12d3b77e301510469ad13428ccb1a5871bce03f1b9b4769c6754f6f428e88",
+    "guide": "https://bptrade.co/guides/bp-trade-review"
   }
 ]
