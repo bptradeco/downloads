@@ -12,5 +12,12 @@
     "file": "files/BPTradeReview_v1.0.1.zip",
     "sha256": "4d0951ad9e3cfeb0da85838ddc076fa4bbabb8f691c18947a42823fa39bae30a",
     "guide": "https://bptrade.co/guides/bp-trade-review"
+  },
+  {
+    "tag": "journal-capture-1.0.0",
+    "title": "BP Journal Capture 1.0.0",
+    "file": "files/BPJournalCapture.zip",
+    "sha256": "28ca57e1937c7e8981349977f2ac30822aad642b6b57d43237f8f65761176fa1",
+    "guide": "https://bptrade.co/tools"
   }
 ]
