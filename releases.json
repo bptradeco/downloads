@@ -47,5 +47,12 @@
     "file": "files/journal-pack-2026-12-27/BPJournalPack.zip",
     "sha256": "fe18e7e31ee80e706a8140fee7d5effd25faaf452a81bb101bd3c3b336fe0c34",
     "guide": "https://bptrade.co/guides/bp-trade-review"
+  },
+  {
+    "tag": "journal-pack-2026-12-28",
+    "title": "BP Journal Pack: BP Trade Review 1.1.1 and BP Snap 1.2.1",
+    "file": "files/journal-pack-2026-12-28/BPJournalPack.zip",
+    "sha256": "b0dc0648b9662e917cf86f490c8a93882e29943cc522c6f19d638d5009b18a57",
+    "guide": "https://bptrade.co/guides/bp-trade-review"
   }
 ]
