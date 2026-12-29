@@ -68,5 +68,12 @@
     "file": "files/journal-capture-1.1.0/BPJournalCapture.zip",
     "sha256": "f9c7245000fee80f899467f84610243d48769b6c76ec65cdfad27fd89c9d6e22",
     "guide": "https://bptrade.co/guides/bp-journal-capture"
+  },
+  {
+    "tag": "bp-sync-1.0.2",
+    "title": "BP Sync 1.0.2",
+    "file": "files/bp-sync-1.0.2/BPSync.zip",
+    "sha256": "01aca80b1d055ac3ae27323d0905a47b6ae791fbbff4415a56f9dd5ce53fda4f",
+    "guide": "https://bptrade.co/guides/bp-sync"
   }
 ]
