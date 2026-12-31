@@ -75,5 +75,26 @@
     "file": "files/bp-sync-1.0.2/BPSync.zip",
     "sha256": "01aca80b1d055ac3ae27323d0905a47b6ae791fbbff4415a56f9dd5ce53fda4f",
     "guide": "https://bptrade.co/guides/bp-sync"
+  },
+  {
+    "tag": "journal-capture-1.2.0",
+    "title": "BP Journal Capture 1.2.0",
+    "file": "files/journal-capture-1.2.0/BPJournalCapture.zip",
+    "sha256": "ad07acfe7077dc726c741c53bcbc3cdf895c0068b6a8f92ab989ac5c0ffd3bb1",
+    "guide": "https://bptrade.co/guides/bp-journal-capture"
+  },
+  {
+    "tag": "journal-pack-2026-12-30",
+    "title": "BP Journal Pack: BP Snap 1.3.0 and BP Trade Review 1.2.0",
+    "file": "files/journal-pack-2026-12-30/BPJournalPack.zip",
+    "sha256": "835c0114d1cb13808245d82e6b8e4088a46d3d62a6d275ab66ce4b8b2639314b",
+    "guide": "https://bptrade.co/guides/bp-trade-review"
+  },
+  {
+    "tag": "bp-sync-1.1.0",
+    "title": "BP Sync 1.1.0",
+    "file": "files/bp-sync-1.1.0/BPSync.zip",
+    "sha256": "f8f192df0586f44d7f7c85e67254899a08a8b5f86fa650bf550bc9bfede0c4a7",
+    "guide": "https://bptrade.co/guides/bp-sync"
   }
 ]
